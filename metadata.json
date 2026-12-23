@@ -1,0 +1,6 @@
+{
+  "name": "CivicResolve — AI Citizen Grievance Platform",
+  "description": "AI-assisted multilingual citizen grievance classification, semantic duplicate detection, and self-correcting department routing platform backed by PostgreSQL.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
